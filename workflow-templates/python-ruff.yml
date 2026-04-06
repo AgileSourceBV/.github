@@ -1,0 +1,13 @@
+name: Python Ruff CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  ruff:
+    uses: AgileSourceBV/.github/.github/workflows/python-ruff-reusable.yml@main
+    with:
+      python-version: "3.12"
+      lint-paths: "."
+

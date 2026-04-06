@@ -1,0 +1,13 @@
+{
+  "name": "Python Ruff CI",
+  "description": "Baseline Python CI with Ruff lint and format checks for AgileSourceBV repositories.",
+  "iconName": "python",
+  "categories": [
+    "Python"
+  ],
+  "filePatterns": [
+    "^pyproject\\.toml$",
+    "^requirements.*\\.txt$",
+    "^setup\\.py$"
+  ]
+}
