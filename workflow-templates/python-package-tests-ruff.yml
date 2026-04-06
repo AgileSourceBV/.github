@@ -1,0 +1,15 @@
+name: Python Package Tests and Ruff CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python-quality:
+    uses: AgileSourceBV/.github/.github/workflows/python-package-tests-ruff-reusable.yml@main
+    with:
+      python-version: "3.12"
+      requirements-file: "requirements.txt"
+      lint-paths: "."
+      test-command: "pytest"
+

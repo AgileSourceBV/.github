@@ -1,0 +1,15 @@
+{
+  "name": "Python Package Tests and Ruff CI",
+  "description": "Python baseline with Ruff plus pytest for package-style repositories.",
+  "iconName": "python",
+  "categories": [
+    "Python"
+  ],
+  "filePatterns": [
+    "^pyproject\\.toml$",
+    "^requirements.*\\.txt$",
+    "^setup\\.py$",
+    "^tests/"
+  ]
+}
+

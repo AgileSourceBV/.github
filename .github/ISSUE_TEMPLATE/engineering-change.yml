@@ -1,0 +1,44 @@
+name: Engineering change
+description: Track a technical improvement, standardization or maintenance task
+title: "[Engineering]: "
+labels:
+  - engineering
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be improved or standardized?
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this worth doing now?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: List repositories, services or modules in scope.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - criterion 1
+        - criterion 2
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and tradeoffs
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation plan
+      description: Which checks or review steps prove completion?
+
